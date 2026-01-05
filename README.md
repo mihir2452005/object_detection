@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AutoFetch-Detect: An Automated LLM-Enhanced Real-Time Object Detection System
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/release/python-3100/)
@@ -224,3 +225,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 - Llama-2 for the language model foundation
 - Hugging Face for model hosting
 - Flutter team for the cross-platform framework
+=======
+# object_detection
+>>>>>>> b7b766ae8bc61c27dc3245a7626fff66281fbc98
